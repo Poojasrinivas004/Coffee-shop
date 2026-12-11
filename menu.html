@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>coffee Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-image: url("https://jupiterhadley.com/wp-content/uploads/2025/08/Coffee-Beans-scaled.jpg");
+        }
+        
+        
+
+        .navbar {
+            background-color:#4e342e;
+            font-weight: bold;
+            font-style: italic;
+            
+        
+        }
+        h1{
+            font-style: italic;
+            font-weight: bold;
+            font-family: cursive;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+        .card img {
+            height: 300px;
+            object-fit: cover;
+        }
+
+        
+
+    </style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+         <a class="navbar-brand d-flex align-items-center" href="index.html">
+    <img src="data:image/png;base64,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" alt="Cake Shop Logo"
+         width="100" height="50"
+         class="rounded-circle me-2">
+
+    
+</a>
+        <a class="navbar-brand" href="index.html">Coffee Shop</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+         <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="container text-center mt-5">
+    <h1>Menu</h1>
+    <p>We make delicious and fresh coffees with love.</p>
+</div>
+
+<div class="container mt-4 mb-5">
+    <div class="row text-center">
+
+        <div class="col-md-4 mb-3">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVIzvtm9CCOFCYZWH2IrQp_XPOe8cESPF_Axi8MGweO98y_hrR9fiulTax&s=10"
+                    class="card-img-top" alt="Chocolate Cake">
+                <div class="card-body">
+                    <h5>Americano</h5>
+                    <h2>$50</h2>
+                    
+                    <button class="btn btn-danger">Order Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card">
+                <img src="https://img.magnific.com/free-photo/closeup-classic-fresh-espresso-served-dark-surface_1220-5376.jpg"
+                    class="card-img-top" alt="Strawberry Cake">
+                <div class="card-body">
+                    <h5>Expresso</h5>
+                    <h2>$25</h2>
+                    
+                    <button class="btn btn-danger">Order Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card">
+                <img src="https://www.spoonfulofflavor.com/wp-content/uploads/2021/11/mocha-latte-recipe.jpg"
+                    class="card-img-top" alt="Cupcakes">
+                <div class="card-body">
+                    <h5>Lattee</h5>
+                    <h2>$75</h2>
+                    
+                    <button class="btn btn-danger">Order Now</button>
+                </div>
+            </div>
+        </div>
+         <div class="col-md-4 mb-3">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRINPy3gMPsioqSD-V3tlcGW107c9ZPaMpLDcmBj_UdVVJPxcAFjH-x3ks&s=10"
+                    class="card-img-top" alt="Cupcakes">
+                <div class="card-body">
+                    <h5>Cappuccino</h5>
+                    <h2>$50</h2>
+                    
+                    <button class="btn btn-danger">Order Now</button>
+                </div>
+                
+            </div>
+            </div>
+                <div class="col-md-4 mb-3">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbK_beiSO62hFaJaNMTCjcqs2CFiXtNCgJsT0c9HQA4hVZcuOTT_naXumq&s=10"
+                    class="card-img-top" alt="Cupcakes">
+                <div class="card-body">
+                    <h5>Filter Coffee</h5>
+                    <h2>$30</h2>
+                    
+                    <button class="btn btn-danger">Order Now</button>
+                </div>
+                </div>
+                </div>
+                <div class="col-md-4 mb-3">
+            <div class="card">
+                <img src="https://vivani.de/wp-content/uploads/2024/04/chocolate-iced-coffee-recipe-vivani-organic.png"
+                    class="card-img-top" alt="Cupcakes">
+                <div class="card-body">
+                    <h5>Iced Coffee</h5>
+                    <h2>$45</h2>
+                    <button class="btn btn-danger">Order Now</button>
+                </div>
+                </div>
+                </div>
+
+                
+
+    </div>
+</div>
+<footer class="text-center text-white p-4"
+    style="background-color: black;">
+
+    <h4>Coffee Shop</h4>
+
+    <p>Fresh Coffee | Delicious Taste</p>
+
+    <p>Home</p>
+    <p>Menu</p>
+    <p>Contact us</p>
+    
+
+    <hr>
+
+    <p>Phone: xxxxxxxxxx</p>
+    <p>Email: sweetcoffee@gmail.com</p>
+    <p>Address: Coimbatore, Tamil Nadu</p>
+
+    <hr>
+
+    <p class="mb-0">
+        © 2026 Coffee Shop | All Rights Reserved
+    </p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
